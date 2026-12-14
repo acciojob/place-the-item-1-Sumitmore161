@@ -1,2 +1,27 @@
 
 /* Your CSS Code here. */
+body {
+  margin: 0;                      /* lets the end items touch the screen edges */
+}
+
+.holder {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;                /* extra items go to the next row */
+  justify-content: space-between; /* first and last touch the ends */
+}
+
+.item {
+  width: 100px;
+  height: 100px;
+  flex-shrink: 0;                 /* items never squash */
+  font-size: 50px;
+}
+
+.item1 { background-color: red; }
+.item2 { background-color: blue; }
+
+.item3 {
+  background-color: green;
+  order: -1;                      /* shows item 3 first */
+}
